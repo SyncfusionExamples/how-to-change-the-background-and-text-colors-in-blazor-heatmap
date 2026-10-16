@@ -48,10 +48,6 @@ dotnet run
 
 4. Open the local application URL displayed in the application output window.
 
-## Project Structure
-
-- `Pages/Index.razor` — contains the `SfHeatMap` implementation, text-style configuration, HeatMap data initialization, and CSS-based background customization.
-
 ## Support and Feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
