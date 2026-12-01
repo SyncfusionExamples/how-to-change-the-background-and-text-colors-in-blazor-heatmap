@@ -39,14 +39,19 @@ This sample demonstrates how to customize the appearance of a Syncfusion [Blazor
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the project directory containing `Sample.csproj`.
-
-```bash
-dotnet restore
-dotnet run
-```
-
-4. Open the local application URL displayed in the application output window.
+3. Navigate to the directory containing `.csproj` file.
+4. Restore the NuGet packages by running the following command:
+   ```bash
+   dotnet restore
+   ```
+5. Build the application by running the following command:
+   ```bash
+   dotnet build
+   ```
+6. Run the application by executing the following command:
+   ```bash
+   dotnet run
+   ```
 
 ## Support and Feedback
 
